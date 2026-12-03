@@ -24,6 +24,7 @@ stop@{ shape: fr-circ, label: "Stop" }
 
 start --> nilai --> max --> min --> avg --> ini --> for
 for -- ya --> maxp
-maxp -- ya --> hasilmax --> minp --> hasilmin --> avgp --> ip --> for
+maxp -- ya --> hasilmax --> minp 
+minp -- ya --> hasilmin --> avgp --> ip --> for
 for -- tidak --> hasilavg --> printmax --> printmin -->  printavg --> stop
 ```
