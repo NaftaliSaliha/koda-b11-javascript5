@@ -9,14 +9,14 @@ max@{ shape: rect, label: "max = 0" }
 min@{ shape: rect, label: "min = 0" }
 avg@{ shape: rect, label: "avg = 0" }
 ini@{ shape: rect, label: "i = 0" }
-for@{ shape: diam, label: "i < 5" }
+for@{ shape: diam, label: "i < nilai.length" }
 maxp@{ shape: diam, label: "nilai[i] > max" }
 hasilmax@{ shape: rect, label: "max = nilai[i]" }
 minp@{ shape: diam, label: "i == 0 || nilai[i] < min" }
 hasilmin@{ shape: rect, label: "min = nilai[i]" }
 avgp@{ shape: rect, label: "avg = avg + nilai[i]" }
 ip@{ shape: rect, label: "i++" }
-hasilavg@{ shape: rect, label: "avg = avg/5" }
+hasilavg@{ shape: rect, label: "avg = avg/i" }
 printmax@{ shape: lean-r, label: "max" }
 printmin@{ shape: lean-r, label: "min" }
 printavg@{ shape: lean-r, label: "avg" }
